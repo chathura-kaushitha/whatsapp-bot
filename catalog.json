@@ -1,0 +1,27 @@
+{
+  "company_name": "Ravanora",
+  "currency": "Rs.",
+  "products": [
+    {
+      "id": "web_dev_basic",
+      "name": "Standard Web Development",
+      "price": "25,000",
+      "description": "A professional, responsive website for your business. Includes home page, about us, services, and contact form.",
+      "features": ["Responsive Design", "SEO Optimization", "Fast Loading", "1 Year Support"]
+    },
+    {
+      "id": "app_dev_basic",
+      "name": "Mobile App Development",
+      "price": "75,000",
+      "description": "High-performance Android and iOS mobile application tailored to your business needs.",
+      "features": ["Cross-platform support", "Modern UI/UX", "Backend integration", "Play Store/App Store submission"]
+    },
+    {
+      "id": "custom_software",
+      "name": "Custom Software Solution",
+      "price": "Contact for pricing",
+      "description": "Tailor-made software solutions to automate your business processes and improve efficiency.",
+      "features": ["Scalable Architecture", "Secure Data Management", "Custom Dashboards"]
+    }
+  ]
+}

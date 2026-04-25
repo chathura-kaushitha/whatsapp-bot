@@ -1,0 +1,5 @@
+# WhatsApp Bot - Ignore these folders/files
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+.env
